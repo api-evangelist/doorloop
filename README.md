@@ -110,18 +110,32 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Doorloop Agentic Access](https://apis.io/agentic-access/doorloop/doorloop-agentic-access/)
+- [DoorLoop Agentic Access](https://apis.io/agentic-access/doorloop/doorloop-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
+- [Account](https://apis.io/schemas/doorloop/doorloop-account/)
+- [communication](https://apis.io/schemas/doorloop/doorloop-communication/)
+- [expense](https://apis.io/schemas/doorloop/doorloop-expense/)
+- [file](https://apis.io/schemas/doorloop/doorloop-file/)
 - [fullLeaseCreateRequest](https://apis.io/schemas/doorloop/doorloop-full-lease-create-request/)
 - [Lease-Payment](https://apis.io/schemas/doorloop/doorloop-lease-payment/)
+- [leaseReversedPayment](https://apis.io/schemas/doorloop/doorloop-lease-reversed-payment/)
+- [journalEntry](https://apis.io/schemas/doorloop/doorloop-lease-transaction/)
+- [mongoId](https://apis.io/schemas/doorloop/doorloop-mongo-id/)
+- [note](https://apis.io/schemas/doorloop/doorloop-note/)
+- [owner](https://apis.io/schemas/doorloop/doorloop-owner/)
+- [profitAndLossReportItem](https://apis.io/schemas/doorloop/doorloop-profit-and-loss-report-item/)
 - [property](https://apis.io/schemas/doorloop/doorloop-property/)
+- [propertyGroup](https://apis.io/schemas/doorloop/doorloop-property-group/)
 - [task](https://apis.io/schemas/doorloop/doorloop-task/)
 - [tenant](https://apis.io/schemas/doorloop/doorloop-tenant/)
 - [unit](https://apis.io/schemas/doorloop/doorloop-unit/)
+- [user](https://apis.io/schemas/doorloop/doorloop-user/)
+- [vendor](https://apis.io/schemas/doorloop/doorloop-vendor/)
+- [vendorTransaction](https://apis.io/schemas/doorloop/doorloop-vendor-transaction/)
 
 #### JSON-LD (1)
 
@@ -139,27 +153,28 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Doorloop Authentication](https://apis.io/security/doorloop/doorloop-authentication/)
-- [Doorloop Domain Security](https://apis.io/security/doorloop/doorloop-domain-security/)
-- [Doorloop Vulnerability Disclosure](https://apis.io/security/doorloop/doorloop-vulnerability-disclosure/)
+- [DoorLoop Authentication](https://apis.io/security/doorloop/doorloop-authentication/)
+- [DoorLoop Domain Security](https://apis.io/security/doorloop/doorloop-domain-security/)
+- [DoorLoop Vulnerability Disclosure](https://apis.io/security/doorloop/doorloop-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Doorloop Plans Pricing](https://apis.io/plans/doorloop/doorloop-plans-pricing/)
+- [DoorLoop Plans Pricing](https://apis.io/plans/doorloop/doorloop-plans-pricing/)
+- [DoorLoop Price Estimates](https://apis.io/plans/doorloop/doorloop-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Doorloop Rate Limits](https://apis.io/rate-limits/doorloop/doorloop-rate-limits/)
+- [DoorLoop Rate Limits](https://apis.io/rate-limits/doorloop/doorloop-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Doorloop Finops](https://apis.io/finops/doorloop/doorloop-finops/)
+- [DoorLoop Finops](https://apis.io/finops/doorloop/doorloop-finops/)
 
 ## Where to find this API
 
@@ -177,18 +192,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 61.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.7 |
-| Contract quality | 69.3 |
+| Discoverability | 86.7 |
+| Contract quality | 84.4 |
 | Contract governance | 22.0 |
-| Operational transparency | 31.6 |
-| Developer ergonomics | 25.0 |
-| Access clarity | 52.6 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 68.1 |
 
-**Agent readiness 36.6** — agent-ready
+**Agent readiness 36.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -213,6 +228,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
